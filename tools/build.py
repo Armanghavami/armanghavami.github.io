@@ -22,6 +22,7 @@ ICONS = {
     "electrochem": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9 2h6M10 2v6L4.5 18.5A2.3 2.3 0 0 0 6.6 22h10.8a2.3 2.3 0 0 0 2.1-3.5L14 8V2"/><path d="M7 15h10"/></svg>',
     "ml": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h3M7 18h3M14 6l3.5 4.5M14 18l3.5-4.5M6.2 7.6l4.6 8.8M6.2 16.4l4.6-8.8"/></svg>',
 }
+GHSVG = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>'
 SCHOLAR = "https://scholar.google.com/citations?user=pzNCbY0AAAAJ"
 GITHUB = "https://github.com/Armanghavami"
 ZENODO = "https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Ghavami%2C%20Arman%22"
@@ -122,7 +123,6 @@ def build_index():
   <div class="hero">
     <h1>Arman Ghavami</h1>
     <p class="role">Independent researcher · Vienna, Austria</p>
-    <p class="lead">I take results that are already published and check them against rules that must hold exactly. When a result breaks a rule, I work out why, and what measurement would settle it. My work so far covers semiconductor devices, electrochemistry and machine learning for science, and every number can be rerun from open data and code.</p>
     <div class="links">
       <a class="pill" href="{SCHOLAR}" rel="me"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.4L12 16.2l-6.5-3.6z"/></svg>Google Scholar</a>
       <a class="pill" href="{GITHUB}" rel="me"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
@@ -174,7 +174,7 @@ def build_index():
         <div class="actions">
           <a href="papers/{p['pdf']}">PDF</a>
           <a href="{url}">Abstract and figures</a>
-          <a href="{p['code']}">Data and code</a>
+          <a href="{p['code']}">GitHub (data and code)</a>
           <a href="https://doi.org/{p['doi']}">Zenodo</a>
           <button class="linkbtn" data-copy="bib-{p['slug']}">Copy BibTeX</button>
           <pre id="bib-{p['slug']}" hidden>{esc(bibtex(p))}</pre>
@@ -200,12 +200,12 @@ def build_index():
       </div>
     </article>
 """)
-    o.append("""  </section>
+    o.append(f"""  </section>
 
   <section id="about" class="about">
     <h2>About</h2>
-    <p>I work independently in Vienna. My research takes numbers that are already published, puts them next to rules that must hold exactly, and asks which conclusions survive. The rules come from physics and chemistry, such as the band gap sum at a metal contact. When a reading fails, I try to find out why, and what a measurement would need to settle it.</p>
-    <p>All papers here come with their data, extraction protocols and code, so anyone can check a number or reuse the method. Comments, corrections and criticism are very welcome. The easiest way to reach me is through GitHub.</p>
+    <p>Hi, I'm Arman, an independent researcher in Vienna. I'm open to cooperation, and open to criticism.</p>
+    <p>The best way to reach me is <a href="{GITHUB}">GitHub</a>.</p>
   </section>
 
 </main>
@@ -250,7 +250,7 @@ def build_paper(p):
       <a class="btn" href="https://doi.org/{p['doi']}">Zenodo record</a>
       <button class="btn" data-copy="bib">Copy BibTeX</button>
     </div>
-    <p class="badgeline"><a class="doibadge" href="https://doi.org/{p['doi']}"><span>DOI</span><span>{esc(p['doi'])}</span></a></p>
+    <p class="badgeline"><a class="doibadge" href="https://doi.org/{p['doi']}"><span>DOI</span><span>{esc(p['doi'])}</span></a><a class="ghlink" href="{p['code']}">{GHSVG}github.com/{esc(p['code'].split('github.com/')[1])}</a></p>
   </div>
   <div class="keybox">
     <h2>Key results</h2>
