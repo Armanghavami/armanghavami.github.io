@@ -10,7 +10,7 @@
       "id": "electrochem",
       "name": "Electrochemistry and catalysis",
       "text": "Reaction mechanisms in electrocatalysis. I test what published kinetic data can and cannot prove about which step of a reaction is the slow one.",
-      "status": "First preprints coming soon"
+      "status": ""
     },
     {
       "id": "ml",
@@ -74,6 +74,34 @@
         "Only gate-all-around Ge wires of at most 7 nm reach it among practical group IV designs."
       ],
       "thumb": "half-gap-thumb.png"
+    },
+    {
+      "slug": "named-but-not-measured",
+      "area": "electrochem",
+      "status": "Preprint",
+      "title": "Named but not measured: the limiting step of oxygen evolution in 398 papers",
+      "short": "Named but not measured",
+      "date": "2026-12-09",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.25025509",
+      "pages": 20,
+      "pdf": "Ghavami_2026_named_but_not_measured.pdf",
+      "code": "https://github.com/Armanghavami/oer-limiting-step-audit",
+      "bibkey": "Ghavami2026named",
+      "img": "oer-audit.png",
+      "img_w": 1400,
+      "img_h": 408,
+      "img_alt": "From 1,760 papers on oxygen evolution to 398 that name a limiting step, and the evidence given where the step is named",
+      "caption": "(a) From 1,760 open-access papers to the 398 research articles that name a specific limiting step for their own catalyst. (b) The evidence given in the sentence that names the step and its two neighbours. Numbers are percentages.",
+      "description": "Papers on oxygen evolution catalysts name the step that limits the reaction. Of 398 papers that do so for their own catalyst, 90 % offer no measurement of the surface state where the step is named, and a proof shows the current alone cannot name it.",
+      "summary": "Papers on oxygen evolution catalysts routinely name the step that limits the reaction and build design rules on it. A short proof shows that the current alone cannot tell which step that is. I then read what 398 papers offer as evidence where they name the step.",
+      "headline": "In <b>90 %</b> of 398 papers the limiting step is named without a measurement that sees the surface state.",
+      "keys": [
+        "Shifting every kinetic step along the reaction cycle gives a different limiting step and <b>exactly the same current</b>, for any potential program, pH, temperature or H/D exchange.",
+        "In <b>90 %</b> of 398 papers the step is named with no state-resolved measurement beside it. A second, independent set of 157 papers gives 96 %.",
+        "Of 317 papers that call the step rate-determining, <b>58 to 80 %</b> rest on computed thermodynamics, current analysis or nothing stated."
+      ],
+      "thumb": "oer-audit-thumb.png"
     }
   ],
   "projects": [
