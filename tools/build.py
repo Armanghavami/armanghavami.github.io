@@ -6,20 +6,21 @@ content/<slug>.abstract.html, add an entry to content/site.json, then run
     python3 tools/build.py
 It rewrites index.html, papers/<slug>.html and sitemap.xml.
 """
-import json, html, datetime, pathlib
+import json, html, datetime, pathlib, hashlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://armanghavami.github.io/"
 D = json.loads((ROOT / "content/site.json").read_text())
 AREAS = {a["id"]: a for a in D["areas"]}
 PAPERS = sorted(D["papers"], key=lambda p: p["date"], reverse=True)
+CSSV = hashlib.md5((pathlib.Path(__file__).resolve().parent.parent / "style.css").read_bytes()).hexdigest()[:8]
 TODAY = datetime.date.today().isoformat()
 MONTHS = "January February March April May June July August September October November December".split()
 
 ICONS = {
-    "devices": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>',
-    "electrochem": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6L4.5 18.5A2.3 2.3 0 0 0 6.6 22h10.8a2.3 2.3 0 0 0 2.1-3.5L14 8V2"/><path d="M7 15h10"/></svg>',
-    "ml": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h3M7 18h3M14 6l3.5 4.5M14 18l3.5-4.5M6.2 7.6l4.6 8.8M6.2 16.4l4.6-8.8"/></svg>',
+    "devices": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>',
+    "electrochem": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9 2h6M10 2v6L4.5 18.5A2.3 2.3 0 0 0 6.6 22h10.8a2.3 2.3 0 0 0 2.1-3.5L14 8V2"/><path d="M7 15h10"/></svg>',
+    "ml": '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h3M7 18h3M14 6l3.5 4.5M14 18l3.5-4.5M6.2 7.6l4.6 8.8M6.2 16.4l4.6-8.8"/></svg>',
 }
 SCHOLAR = "https://scholar.google.com/citations?user=pzNCbY0AAAAJ"
 GITHUB = "https://github.com/Armanghavami"
@@ -59,7 +60,7 @@ def head(title, desc, canonical, prefix, extra=""):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
 {extra}<link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{prefix}style.css">
+<link rel="stylesheet" href="{prefix}style.css?v={CSSV}">
 </head>
 <body>
 <header class="top">
@@ -123,9 +124,9 @@ def build_index():
     <p class="role">Independent researcher · Vienna, Austria</p>
     <p class="lead">I take results that are already published and check them against rules that must hold exactly. When a result breaks a rule, I work out why, and what measurement would settle it. My work so far covers semiconductor devices, electrochemistry and machine learning for science, and every number can be rerun from open data and code.</p>
     <div class="links">
-      <a class="pill" href="{SCHOLAR}" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.4L12 16.2l-6.5-3.6z"/></svg>Google Scholar</a>
-      <a class="pill" href="{GITHUB}" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
-      <a class="pill" href="{ZENODO}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v3.2L9.1 17H20v3H4v-3.2L14.9 7H4z"/></svg>Zenodo</a>
+      <a class="pill" href="{SCHOLAR}" rel="me"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.4L12 16.2l-6.5-3.6z"/></svg>Google Scholar</a>
+      <a class="pill" href="{GITHUB}" rel="me"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a class="pill" href="{ZENODO}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 4h16v3.2L9.1 17H20v3H4v-3.2L14.9 7H4z"/></svg>Zenodo</a>
     </div>
   </div>
 
