@@ -4,112 +4,141 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arman Ghavami · Research</title>
-<meta name="description" content="Arman Ghavami, independent researcher in Vienna. Papers on Schottky barriers, reconfigurable transistors and open re-analysis of published device data, plus ink detection on the Herculaneum scrolls.">
+<meta name="description" content="Arman Ghavami, independent researcher in Vienna. Open papers that test published results against exact rules, in semiconductor devices, electrochemistry and machine learning for science, with all data and code public.">
 <meta name="author" content="Arman Ghavami">
 <link rel="canonical" href="https://armanghavami.github.io/">
 <meta property="og:title" content="Arman Ghavami · Research">
-<meta property="og:description" content="Papers on Schottky barriers and reconfigurable transistors, with all data and code open.">
-<meta property="og:type" content="website">
+<meta property="og:description" content="Arman Ghavami, independent researcher in Vienna. Open papers that test published results against exact rules, in semiconductor devices, electrochemistry and machine learning for science, with all data and code public.">
 <meta property="og:url" content="https://armanghavami.github.io/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Arman Ghavami",
-  "jobTitle": "Independent researcher",
-  "address": {"@type": "PostalAddress", "addressLocality": "Vienna", "addressCountry": "AT"},
-  "url": "https://armanghavami.github.io/",
-  "sameAs": [
-    "https://github.com/Armanghavami",
-    "https://scholar.google.com/citations?user=pzNCbY0AAAAJ"
-  ],
-  "knowsAbout": ["Schottky barriers", "semiconductor device physics", "reconfigurable transistors", "nanowire transistors", "2D semiconductors"]
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Arman Ghavami",
+ "jobTitle": "Independent researcher",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Vienna",
+  "addressCountry": "AT"
+ },
+ "url": "https://armanghavami.github.io/",
+ "sameAs": [
+  "https://github.com/Armanghavami",
+  "https://scholar.google.com/citations?user=pzNCbY0AAAAJ"
+ ],
+ "knowsAbout": [
+  "semiconductor device physics",
+  "Schottky barriers",
+  "reconfigurable transistors",
+  "electrocatalysis",
+  "reaction kinetics",
+  "machine learning for science"
+ ]
 }
 </script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header class="top">
   <div class="wrap">
     <a class="name" href="./">Arman Ghavami</a>
-    <nav>
-      <a href="#papers">Papers</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-    </nav>
+    <nav><a href="#research">Research</a><a href="#papers">Papers</a><a href="#projects">Projects</a><a href="#about">About</a></nav>
   </div>
 </header>
-
 <main class="wrap">
 
   <div class="hero">
     <h1>Arman Ghavami</h1>
     <p class="role">Independent researcher · Vienna, Austria</p>
-    <p class="lead">I test published results in semiconductor device physics against simple, exact constraints, and ask what they allow and what they rule out. Every number in my papers can be rerun from open data and code.</p>
+    <p class="lead">I take results that are already published and check them against rules that must hold exactly. When a result breaks a rule, I work out why, and what measurement would settle it. My work so far covers semiconductor devices, electrochemistry and machine learning for science, and every number can be rerun from open data and code.</p>
     <div class="links">
-      <a class="pill" href="https://scholar.google.com/citations?user=pzNCbY0AAAAJ" rel="me">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.4L12 16.2l-6.5-3.6z"/></svg>
-        Google Scholar</a>
-      <a class="pill" href="https://github.com/Armanghavami" rel="me">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
-        GitHub</a>
-      <a class="pill" href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Ghavami%2C%20Arman%22">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v3.2L9.1 17H20v3H4v-3.2L14.9 7H4z"/></svg>
-        Zenodo</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=pzNCbY0AAAAJ" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.4L12 16.2l-6.5-3.6z"/></svg>Google Scholar</a>
+      <a class="pill" href="https://github.com/Armanghavami" rel="me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      <a class="pill" href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Ghavami%2C%20Arman%22"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v3.2L9.1 17H20v3H4v-3.2L14.9 7H4z"/></svg>Zenodo</a>
     </div>
   </div>
 
   <div class="stats">
     <div><b>2</b><span>open preprints</span></div>
-    <div><b>70</b><span>published barrier pairs tested</span></div>
+    <div><b>3</b><span>research areas</span></div>
     <div><b>100%</b><span>data and code public</span></div>
   </div>
 
+  <section id="research">
+    <h2>Research</h2>
+    <div class="areas">
+      <div class="areacard a-devices">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+        <h3>Semiconductor devices</h3>
+        <p>Transistor contacts and the barriers that control them. I test published barrier readings against the band gap, and work out what that means for how fast new transistor types can switch.</p>
+        <span class="note">2 papers</span>
+      </div>
+      <div class="areacard a-electrochem">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M10 2v6L4.5 18.5A2.3 2.3 0 0 0 6.6 22h10.8a2.3 2.3 0 0 0 2.1-3.5L14 8V2"/><path d="M7 15h10"/></svg></div>
+        <h3>Electrochemistry and catalysis</h3>
+        <p>Reaction mechanisms in electrocatalysis. I test what published kinetic data can and cannot prove about which step of a reaction is the slow one.</p>
+        <span class="note">First preprints coming soon</span>
+      </div>
+      <div class="areacard a-ml">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h3M7 18h3M14 6l3.5 4.5M14 18l3.5-4.5M6.2 7.6l4.6 8.8M6.2 16.4l4.6-8.8"/></svg></div>
+        <h3>Machine learning for science</h3>
+        <p>Models for scientific data that are tested on data they never saw during training, and that say &quot;don&#x27;t know&quot; instead of guessing.</p>
+        <span class="note">1 open project</span>
+      </div>
+    </div>
+  </section>
+
   <section id="papers">
     <h2>Papers</h2>
-
-    <article class="card">
-      <div>
+    <article class="pub" data-area="devices">
+      <a class="pthumb" href="papers/schottky-barrier-band-gap-test.html"><img src="img/barrier-audit.png" alt="Reported barrier sums against band gap for 70 published pairs" loading="lazy"></a>
+      <div class="pbody">
+        <p class="ptags"><span class="area a-devices"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Semiconductor devices</span><span class="tag">Preprint</span><span class="date">8 December 2026</span></p>
         <h3><a href="papers/schottky-barrier-band-gap-test.html">When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs</a></h3>
-        <p class="meta"><span class="tag">Preprint</span> Arman Ghavami · 2026 · Zenodo, doi 10.5281/zenodo.24976619</p>
+        <p class="meta">Arman Ghavami · Zenodo · doi 10.5281/zenodo.24976619 · 47 pages</p>
         <p>At one metal contact, the electron and hole barriers must add up to the band gap. That gives every published pair a check that needs no device model. I collected every pair I could find on a channel of known gap and tested them all.</p>
-        <ul class="key">
-          <li><b>24 of 25</b> pairs read from Arrhenius plots fall 0.3 to 1.0 eV short of the gap, in 10 of 11 studies.</li>
-          <li>Pairs fitted with tunnelling models, and classic diodes as a control, <b>pass</b>.</li>
-          <li>A closed-form rule says when an activation energy stops being the barrier, checked against exact quantum transport.</li>
-        </ul>
+        <p class="headline"><b>24 of 25</b> barrier pairs read from activation energies fall 0.3 to 1.0 eV short of the band gap.</p>
         <div class="actions">
           <a href="papers/Ghavami_2026_activation_energy_Schottky_barrier.pdf">PDF</a>
-          <a href="papers/schottky-barrier-band-gap-test.html">Abstract</a>
+          <a href="papers/schottky-barrier-band-gap-test.html">Abstract and figures</a>
           <a href="https://github.com/Armanghavami/schottky-barrier-audit">Data and code</a>
           <a href="https://doi.org/10.5281/zenodo.24976619">Zenodo</a>
-          <a class="badge" href="https://doi.org/10.5281/zenodo.24976619"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24976619.svg" alt="DOI 10.5281/zenodo.24976619" height="20"></a>
+          <button class="linkbtn" data-copy="bib-schottky-barrier-band-gap-test">Copy BibTeX</button>
+          <pre id="bib-schottky-barrier-band-gap-test" hidden>@misc{Ghavami2026barrier,
+  author = {Arman Ghavami},
+  title  = {When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24976619},
+  note   = {Preprint, Zenodo}
+}</pre>
         </div>
       </div>
-      <a class="thumb" href="papers/schottky-barrier-band-gap-test.html"><img src="img/barrier-audit.png" alt="Reported barrier sums against band gap: activation-energy pairs fall far below the line phi_n + phi_p = E_g" loading="lazy" width="1000" height="957"></a>
     </article>
-
-    <article class="card wide">
-      <div>
+    <article class="pub" data-area="devices">
+      <a class="pthumb" href="papers/half-a-band-gap.html"><img src="img/half-gap-thumb.png" alt="Band diagram at a Schottky contact and published barrier pairs against the sum rule" loading="lazy"></a>
+      <div class="pbody">
+        <p class="ptags"><span class="area a-devices"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Semiconductor devices</span><span class="tag">Preprint</span><span class="date">8 December 2026</span></p>
         <h3><a href="papers/half-a-band-gap.html">Half a Band Gap: A First-Principles Drive Ceiling for Doping-Free Reconfigurable Transistors</a></h3>
-        <p class="meta"><span class="tag">Preprint</span> Arman Ghavami · 2026 · Zenodo, doi 10.5281/zenodo.24976621</p>
+        <p class="meta">Arman Ghavami · Zenodo · doi 10.5281/zenodo.24976621 · 23 pages</p>
         <p>Reconfigurable transistors switch between n and p type with a gate instead of doping. Because the two barriers at one contact add up to the gap, the slower carrier always faces at least half of it. That sets a hard ceiling on drive current.</p>
-        <ul class="key">
-          <li>To break even with CMOS, an ideal device needs a screening length of <b>2 to 3 nm in Ge</b> and about <b>1 nm in Si</b>.</li>
-          <li>Five published devices sit at 5 to 22 nm, <b>22 to 1900 times</b> past break-even.</li>
-          <li>Only gate-all-around Ge wires of at most 7 nm reach it among practical group IV designs.</li>
-        </ul>
+        <p class="headline">Published devices sit <b>22 to 1900 times</b> past the point where they could break even with CMOS.</p>
         <div class="actions">
           <a href="papers/Ghavami_2026_half_band_gap_RFET_ceiling.pdf">PDF</a>
-          <a href="papers/half-a-band-gap.html">Abstract</a>
+          <a href="papers/half-a-band-gap.html">Abstract and figures</a>
           <a href="https://github.com/Armanghavami/rfet-half-band-gap-ceiling">Data and code</a>
           <a href="https://doi.org/10.5281/zenodo.24976621">Zenodo</a>
-          <a class="badge" href="https://doi.org/10.5281/zenodo.24976621"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24976621.svg" alt="DOI 10.5281/zenodo.24976621" height="20"></a>
+          <button class="linkbtn" data-copy="bib-half-a-band-gap">Copy BibTeX</button>
+          <pre id="bib-half-a-band-gap" hidden>@misc{Ghavami2026halfgap,
+  author = {Arman Ghavami},
+  title  = {Half a Band Gap: A First-Principles Drive Ceiling for Doping-Free Reconfigurable Transistors},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24976621},
+  note   = {Preprint, Zenodo}
+}</pre>
         </div>
       </div>
-      <a class="thumb" href="papers/half-a-band-gap.html"><img src="img/half-gap-bound.png" alt="Band diagram at a Schottky contact and published barrier pairs against the sum rule" loading="lazy" width="1146" height="440"></a>
     </article>
   </section>
 
@@ -117,32 +146,42 @@
     <h2>Projects</h2>
     <article class="card nofig">
       <div>
+        <p class="ptags"><span class="area a-ml"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h3M7 18h3M14 6l3.5 4.5M14 18l3.5-4.5M6.2 7.6l4.6 8.8M6.2 16.4l4.6-8.8"/></svg>Machine learning for science</span><span class="tag">Open code</span></p>
         <h3><a href="https://github.com/Armanghavami/vesuvius-sheet-patch">Reading ink in the Herculaneum scrolls</a></h3>
-        <p class="meta"><span class="tag">Open code</span> Vesuvius Challenge open data · 2026</p>
+        <p class="meta">Vesuvius Challenge open data · 2026</p>
         <p>A small ink detection model for the carbonised scrolls buried by Vesuvius in 79 AD. It is tested on scrolls it never saw during training, on both fine and cheap coarse X-ray scans, and it carries ink labels from fine scans onto coarse scans so the model can learn the cheaper scanner without new labelling.</p>
-        <ul class="key">
-          <li>Trained on just two scrolls, it scores AUC <b>0.88</b> on four other scrolls it never saw (202 labelled tiles).</li>
-          <li>Coarse scans in training lift the coarse scanner from a coin flip (0.51) to <b>0.70</b>.</li>
-          <li>One command maps ink probability, with a "don't know" answer, for any sheet in the public catalogue.</li>
-        </ul>
-        <div class="actions">
-          <a href="https://github.com/Armanghavami/vesuvius-sheet-patch">Code and results</a>
-        </div>
+        <ul class="key"><li>Trained on just two scrolls, it scores AUC <b>0.88</b> on four other scrolls it never saw (202 labelled tiles).</li><li>Coarse scans in training lift the coarse scanner from a coin flip (0.51) to <b>0.70</b>.</li><li>One command maps ink probability, with a "don't know" answer, for any sheet in the public catalogue.</li></ul>
+        <div class="actions"><a href="https://github.com/Armanghavami/vesuvius-sheet-patch">Code and results</a></div>
       </div>
     </article>
   </section>
 
   <section id="about" class="about">
     <h2>About</h2>
-    <p>I work independently in Vienna. My research takes numbers that are already published, puts them next to rules that must hold exactly, such as the band gap sum at a metal contact, and asks which conclusions survive. When a reading fails the rule, I try to find out why, and what a measurement would need to settle it.</p>
+    <p>I work independently in Vienna. My research takes numbers that are already published, puts them next to rules that must hold exactly, and asks which conclusions survive. The rules come from physics and chemistry, such as the band gap sum at a metal contact. When a reading fails, I try to find out why, and what a measurement would need to settle it.</p>
     <p>All papers here come with their data, extraction protocols and code, so anyone can check a number or reuse the method. Comments, corrections and criticism are very welcome. The easiest way to reach me is through GitHub.</p>
   </section>
 
 </main>
-
 <footer>
   <div class="wrap">© 2026 Arman Ghavami · Code in the linked repositories is MIT licensed</div>
 </footer>
-
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.dataset.copy).textContent;
+    navigator.clipboard.writeText(t).then(function () {
+      var o = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = o; }, 1400);
+    });
+  });
+});
+document.querySelectorAll('.filters button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.filters button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    var f = b.dataset.f;
+    document.querySelectorAll('.pub').forEach(function (p) { p.hidden = f !== 'all' && p.dataset.area !== f; });
+  });
+});
+</script>
 </body>
 </html>
