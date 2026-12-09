@@ -250,7 +250,7 @@ def build_paper(p):
       <a class="btn" href="https://doi.org/{p['doi']}">Zenodo record</a>
       <button class="btn" data-copy="bib">Copy BibTeX</button>
     </div>
-    <p class="badgeline"><a href="https://doi.org/{p['doi']}"><img src="https://zenodo.org/badge/DOI/{p['doi']}.svg" alt="DOI {esc(p['doi'])}" height="20"></a></p>
+    <p class="badgeline"><a class="doibadge" href="https://doi.org/{p['doi']}"><span>DOI</span><span>{esc(p['doi'])}</span></a></p>
   </div>
   <div class="keybox">
     <h2>Key results</h2>

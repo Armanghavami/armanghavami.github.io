@@ -256,3 +256,8 @@ button.btn { font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; 
   .stats span { font-size: 12px; line-height: 1.3; display: block; }
 }
 @media (max-width: 400px) { .top nav a[href$="#research"] { display: none; } }
+.doibadge { display: inline-flex; font-family: var(--mono); font-size: 12.5px; line-height: 1; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); }
+.doibadge span { padding: 6px 9px; }
+.doibadge span:first-child { background: var(--ink); color: var(--bg); font-weight: 600; }
+.doibadge span:last-child { background: var(--paper); color: var(--blue); }
+.doibadge:hover { text-decoration: none; border-color: var(--faint); }
