@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arman Ghavami · Research</title>
+<meta name="description" content="Arman Ghavami, independent researcher in Vienna. Papers on Schottky barriers, reconfigurable transistors and open re-analysis of published device data, plus ink detection on the Herculaneum scrolls.">
+<meta name="author" content="Arman Ghavami">
+<link rel="canonical" href="https://armanghavami.github.io/">
+<meta property="og:title" content="Arman Ghavami · Research">
+<meta property="og:description" content="Papers on Schottky barriers and reconfigurable transistors, with all data and code open.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://armanghavami.github.io/">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Arman Ghavami",
+  "jobTitle": "Independent researcher",
+  "address": {"@type": "PostalAddress", "addressLocality": "Vienna", "addressCountry": "AT"},
+  "url": "https://armanghavami.github.io/",
+  "sameAs": [
+    "https://github.com/Armanghavami",
+    "https://scholar.google.com/citations?user=pzNCbY0AAAAJ"
+  ],
+  "knowsAbout": ["Schottky barriers", "semiconductor device physics", "reconfigurable transistors", "nanowire transistors", "2D semiconductors"]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="./">Arman Ghavami</a>
+    <nav>
+      <a href="#papers">Papers</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <h1>Arman Ghavami</h1>
+    <p class="role">Independent researcher · Vienna, Austria</p>
+    <p class="lead">I test published results in semiconductor device physics against simple, exact constraints, and ask what they allow and what they rule out. Every number in my papers can be rerun from open data and code.</p>
+    <div class="links">
+      <a class="pill" href="https://scholar.google.com/citations?user=pzNCbY0AAAAJ" rel="me">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.4L12 16.2l-6.5-3.6z"/></svg>
+        Google Scholar</a>
+      <a class="pill" href="https://github.com/Armanghavami" rel="me">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+        GitHub</a>
+    </div>
+  </div>
+
+  <section id="papers">
+    <h2>Papers</h2>
+
+    <article class="card">
+      <div>
+        <h3><a href="papers/schottky-barrier-band-gap-test.html">When is an activation energy a Schottky barrier? A band-gap test for published barrier pairs</a></h3>
+        <p class="meta"><span class="tag">Preprint</span> Arman Ghavami · 2026 · Zenodo, doi 10.5281/zenodo.24976619</p>
+        <p>At one metal contact, the electron and hole barriers must add up to the band gap. That gives every published pair a check that needs no device model. I collected every pair I could find on a channel of known gap and tested them all.</p>
+        <ul class="key">
+          <li><b>24 of 25</b> pairs read from Arrhenius plots fall 0.3 to 1.0 eV short of the gap, in 10 of 11 studies.</li>
+          <li>Pairs fitted with tunnelling models, and classic diodes as a control, <b>pass</b>.</li>
+          <li>A closed-form rule says when an activation energy stops being the barrier, checked against exact quantum transport.</li>
+        </ul>
+        <div class="actions">
+          <a href="papers/Ghavami_2026_activation_energy_Schottky_barrier.pdf">PDF</a>
+          <a href="papers/schottky-barrier-band-gap-test.html">Abstract</a>
+          <a href="https://github.com/Armanghavami/schottky-barrier-audit">Data and code</a>
+          <a href="https://doi.org/10.5281/zenodo.24976619">DOI</a>
+        </div>
+      </div>
+      <a class="thumb" href="papers/schottky-barrier-band-gap-test.html"><img src="img/barrier-audit.png" alt="Reported barrier sums against band gap: activation-energy pairs fall far below the line phi_n + phi_p = E_g" loading="lazy" width="1000" height="957"></a>
+    </article>
+
+    <article class="card wide">
+      <div>
+        <h3><a href="papers/half-a-band-gap.html">Half a Band Gap: A First-Principles Drive Ceiling for Doping-Free Reconfigurable Transistors</a></h3>
+        <p class="meta"><span class="tag">Preprint</span> Arman Ghavami · 2026 · Zenodo, doi 10.5281/zenodo.24976621</p>
+        <p>Reconfigurable transistors switch between n and p type with a gate instead of doping. Because the two barriers at one contact add up to the gap, the slower carrier always faces at least half of it. That sets a hard ceiling on drive current.</p>
+        <ul class="key">
+          <li>To break even with CMOS, an ideal device needs a screening length of <b>2 to 3 nm in Ge</b> and about <b>1 nm in Si</b>.</li>
+          <li>Five published devices sit at 5 to 22 nm, <b>22 to 1900 times</b> past break-even.</li>
+          <li>Only gate-all-around Ge wires of at most 7 nm reach it among practical group IV designs.</li>
+        </ul>
+        <div class="actions">
+          <a href="papers/Ghavami_2026_half_band_gap_RFET_ceiling.pdf">PDF</a>
+          <a href="papers/half-a-band-gap.html">Abstract</a>
+          <a href="https://github.com/Armanghavami/rfet-half-band-gap-ceiling">Data and code</a>
+          <a href="https://doi.org/10.5281/zenodo.24976621">DOI</a>
+        </div>
+      </div>
+      <a class="thumb" href="papers/half-a-band-gap.html"><img src="img/half-gap-bound.png" alt="Band diagram at a Schottky contact and published barrier pairs against the sum rule" loading="lazy" width="1146" height="440"></a>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="card nofig">
+      <div>
+        <h3><a href="https://github.com/Armanghavami/vesuvius-sheet-patch">Reading ink in the Herculaneum scrolls</a></h3>
+        <p class="meta"><span class="tag">Open code</span> Vesuvius Challenge open data · 2026</p>
+        <p>A small ink detection model for the carbonised scrolls buried by Vesuvius in 79 AD. It is tested on scrolls it never saw during training, on both fine and cheap coarse X-ray scans, and it carries ink labels from fine scans onto coarse scans so the model can learn the cheaper scanner without new labelling.</p>
+        <ul class="key">
+          <li>Trained on just two scrolls, it scores AUC <b>0.88</b> on four other scrolls it never saw (202 labelled tiles).</li>
+          <li>Coarse scans in training lift the coarse scanner from a coin flip (0.51) to <b>0.70</b>.</li>
+          <li>One command maps ink probability, with a "don't know" answer, for any sheet in the public catalogue.</li>
+        </ul>
+        <div class="actions">
+          <a href="https://github.com/Armanghavami/vesuvius-sheet-patch">Code and results</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>I work independently in Vienna. My research takes numbers that are already published, puts them next to rules that must hold exactly, such as the band gap sum at a metal contact, and asks which conclusions survive. When a reading fails the rule, I try to find out why, and what a measurement would need to settle it.</p>
+    <p>All papers here come with their data, extraction protocols and code, so anyone can check a number or reuse the method. Comments, corrections and criticism are very welcome. The easiest way to reach me is through GitHub.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Arman Ghavami · Code in the linked repositories is MIT licensed</div>
+</footer>
+
+</body>
+</html>
