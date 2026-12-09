@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://armanghavami.github.io/sitemap.xml
